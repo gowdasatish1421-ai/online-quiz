@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Leaderboard</title>
+</head>
+<body>
+
+    <h1>🏆 Quiz Leaderboard</h1>
+
+    <table border="1">
+        <tr>
+            <th>Rank</th>
+            <th>Student Name</th>
+            <th>Score</th>
+        </tr>
+
+        {% for student in data %}
+        <tr>
+            <td>{{ loop.index }}</td>
+            <td>{{ student[0] }}</td>
+            <td>{{ student[1] }}</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+    <br>
+    <a href="/">Home</a>
+
+</body>
+</html>

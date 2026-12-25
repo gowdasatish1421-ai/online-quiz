@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Questions</title>
+</head>
+<body>
+    <h1>Online Quiz</h1>
+
+    <h3>Question {{ number }} of {{ total }}</h3>
+
+    <h2>{{ question.question }}</h2>
+
+    <form method="POST">
+        {% for option in question.options %}
+            <input type="radio" name="answer"
+            value="{{ option }}" required>
+            {{ option }} <br><br>
+        {% endfor %}
+
+        <button type="submit">Next Question</button>
+    </form>
+</body>
+</html>
